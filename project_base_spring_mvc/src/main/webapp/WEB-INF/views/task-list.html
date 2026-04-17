@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<button>
+    <a href="/tasks/form">Thêm mới</a>
+</button>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>dateLine</th>
+        <th>Priority</th>
+    </tr>
+    <tr th:each="task : ${taskList}">
+        <td th:text="${task.id}">1</td>
+        <td th:text="${task.title}">Device Name</td>
+        <td th:text="${task.dateLine}">Device Description</td>
+        <td th:text="${task.priority}">10</td>
+    </tr>
+</table>
+</body>
+</html>
